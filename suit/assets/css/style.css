@@ -1,0 +1,22 @@
+.bg-img{
+    background-image: radial-gradient( circle farthest-corner at -5.6% -6.8%,  rgba(103,49,145,1) 37.3%, rgba(50,0,129,1) 73.5% );
+    height: 100vh;
+    width: 100vw;
+    background-size: cover;
+    background-position: center;
+}
+
+.bg-atas{
+    background-color: #ffffff50;
+    border-radius: 0px;
+    backdrop-filter: blur(10px);
+    height: 15vh;
+    width: 100vw;
+}
+
+.bg-glasses{
+    background-color: #ffffff50;
+    border: 1px solid #ffffff !important;
+    border-radius: 15px;
+    backdrop-filter: blur(10px);
+}
